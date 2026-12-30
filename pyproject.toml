@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-operating-system-shell"
+version = "0.1.0"
+description = "A small command-line shell built to explore operating-system concepts."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Educational project" }
+authors = [{ name = "Mohammad Aarez" }]
+dependencies = []
+
+[project.scripts]
+mini-shell = "minishell.shell:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
